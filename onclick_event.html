@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html>
+    <head>
+
+    </head>
+
+
+    <!-- displaying date in the <p> tag -->
+    <body>
+        <button onClick="displayDate()">
+            The Time is:
+        </button>
+
+        <script>
+           function displayDate(){
+            document.getElementById("demo").innerHTML = Date();
+           }
+        </script>
+
+        <p id="demo"></p>
+        
+
+
+
+        <!-- displaying date in the pop-up(alert) -->
+         <button onClick="displayingDate()">
+            Current Date and Time
+         </button>
+
+         <script>
+            function displayingDate(){
+                alert("Current Date and Time: "+ Date());
+            }
+         </script>
+
+
+
+
+         <!-- displaying date in the toast -->
+         <style>
+            #toast {
+                visibility: hidden;
+                 }
+
+            #toast.show {
+                visibility: visible;
+                animation: fadein 0.5s, fadeout 0.5s 2.5s;
+             }
+         </style>
+
+         <button onClick="showToast()">
+            Show Current Date
+         </button>
+
+         <div id="toast"></div>
+
+         <script>
+            function showToast(){
+                const toast= document.getElementById("toast");
+
+                toast.innerHTML=new Date();
+                toast.className="show";
+
+                setTimeout(()=>{
+                    toast.className = toast.className.replace("show", "")
+                },3000);
+            }
+         </script>
+
+
+
+
+         <!-- Displaying date in Float Notification -->
+          <style>
+            .floating-notification {
+                display: none;
+                position: fixed;
+                top: 20px;
+                right: 20px;
+                background-color: #0a211f;
+                color: white;
+                padding: 15px 20px;
+                border-radius: 10px;
+                box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+                animation: slideIn 0.4s ease;
+                }
+          </style>
+
+
+          <button onClick="showFloatingNotification()">
+             Show Floating Notification
+          </button>
+
+          <div id="floatingBox" class="floating-notification"></div>
+
+          <script>
+            function showFloatingNotification(){
+                const box = document.getElementById("floatingBox");
+                box.innerHTML = `Current Date: ${new Date()}`;
+                box.style.display = "block";
+
+                setTimeout(()=>{
+                    box.style.display = "none";
+                }, 3000);
+
+            }
+          </script>
+
+    </body>
+</html>

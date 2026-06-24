@@ -1,0 +1,45 @@
+<html>
+    <body>
+        <button onClick="showDate()">
+            Click Me
+        </button>
+
+        <div id="toast"></div>
+
+        <script>
+            function showDate(){
+                const toast = document.getElementById("toast");
+                toast.innerHTML = new Date();
+                toast.className = "show";
+            
+            setTimeout(()=>{
+                toast.className = toast.replace("show", "");
+            },3000);
+        }
+        </script>
+
+
+
+
+
+
+        <div id="mouseoverbox" style="width:100px; height:100px; border:1px solid black;">
+            the text on the div
+        </div>
+
+        <script>
+            const box = document.getElementById("mouseoverbox");
+
+            box.addEventListner("mouseover", function(){
+                box.innerHTML = "mouse is over me!";
+            });
+
+            box.addEventListner("mouseout", function(){
+                box.innerHTML = "mouse is out!";
+            });
+        </script>
+
+
+
+    </body>
+</html>

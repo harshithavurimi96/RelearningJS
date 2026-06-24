@@ -1,0 +1,22 @@
+<html>
+    <head>
+
+    </head>
+    <body>
+        <script>
+            //apiUrl=kjkjj
+            fetch(apiUrl){
+                .then(response =>{
+                    if(!response.ok){
+                        throw new Error('error' +response.status);
+                    }
+                    return response.json();
+                })
+                .then(data =>{
+                    console.log('Temperature' + data.current_weather.temperature);
+                })
+
+
+        </script>
+    </body>
+</html>

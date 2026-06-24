@@ -1,0 +1,52 @@
+<html>
+    <head>
+
+    </head>
+
+    <body>
+        <!-- "Move mouse over this box" will be there as a default text inside the div box -->
+        <div id="mouseoverbox" style="width:200px;height:100px;padding:16px;border:1px solid #000;">
+            Move mouse over this box 
+        </div>
+
+        <script>
+            const box = document.getElementById("mouseoverbox");
+
+            // Let box listen for mouseover
+            box.addEventListener("mouseover", function(){
+                box.innerHTML = "mouse is over me!";
+            });
+
+
+            // Let box listen for mouseout
+            box.addEventListener("mouseout", function(){
+                box.innerHTML = "mouse is out!";
+            });
+        </script>
+
+
+
+
+        <!-- when i hover my mouse on a button, it should change the color of the button to red. give me the javascript code accordingly -->
+        <button id="mousebutton">
+            Hover Me
+        </button>
+
+        <script>
+            const button_box= document.getElementById("mousebutton");
+
+            button_box.addEventListener("mouseover", function(){
+                button_box.style.backgroundColor = "red";
+            });
+
+            button_box.addEventListener("mouseout", function(){
+                button_box.style.backgroundColor = "gray";
+            });
+        </script>
+
+        
+
+
+
+    </body>
+</html>

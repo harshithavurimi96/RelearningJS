@@ -1,0 +1,66 @@
+<html>
+    <head>
+
+    </head>
+    <body>
+        <script>
+           //..............arrays..........
+             // we use destcuturing for arrays and objects. then assign them to variables in a convenient way
+
+            // assigning values
+            let values = [10, 20]
+            [a, b] = values;
+            console.log(a,b); 
+
+            // o/p: 10, 20
+
+
+             // assigning additional values
+            let values1 = [10, 20, 30]
+            [a, b, c] = values1;
+            console.log(a,b,c);
+
+            // o/p : 10, 20, 30
+
+
+            // removing a value
+
+            let value3 = [10,20,30]
+            [a,  ,c] = value3;
+            console.log(a,c);
+
+            // o/p: 10, 30
+
+
+
+
+
+
+            //...........objects.........
+            // normal.
+            employee = {
+                email : "abc@gmail.com",
+                age: 25
+            }
+            console.log(email); //error becoz email is inside the values. So u have to access it from the employee.values
+            console.log(employee.email);
+
+            //if u want to get them individually, then we have to use destructuring
+
+    
+
+
+            employee1 = {
+                email: "abcd@gmail.com",
+                age:30
+            }
+            const {email,age} = employee1;
+
+
+            console.log(email);
+            console.log(age);
+            console.log(email,age);
+           
+        </script>
+    </body>
+</html>

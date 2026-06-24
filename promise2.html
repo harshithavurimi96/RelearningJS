@@ -1,0 +1,25 @@
+<html>
+    <head>
+
+    </head>
+    <body>
+        <script>
+            const testPromise = new Promise((resolve, reject) => {
+                const result = 5+8; //testing purpose
+                if(result === 10){
+                    resolve("promise fulfilled");
+                }
+                else{
+                    reject("promise rejected");
+                }
+            });
+
+            testPromise.then(message => {
+                console.log(message); //to show the success message
+            }).catch(message => {
+                cosnole.log(message); // to show the error message
+            });
+
+        </script>
+    </body>
+</html>
